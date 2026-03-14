@@ -1,0 +1,19 @@
+{
+    "name": "csu-wifi-connect",
+    "version": "0.1.0",
+    "description": "Playwright-based auto login script for the CSU campus portal.",
+    "bin": {
+        "csu-connect": "./scripts/csu-login.mjs"
+    },
+    "files": [
+        "scripts",
+        "README.md"
+    ],
+    "scripts": {
+        "login": "node scripts/csu-login.mjs"
+    },
+    "dependencies": {
+        "@playwright/browser-chromium": "1.58.2",
+        "playwright-core": "1.58.2"
+    }
+}
